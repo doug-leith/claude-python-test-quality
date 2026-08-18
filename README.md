@@ -2,6 +2,7 @@
 
 Reproducibility archive for **"The Quality of Claude AI-authored Python Tests Is Not
 Weaker Than Human-authored Tests"** (D.J. Leith, Trinity College Dublin).
+Paper: [arXiv:2608.15188](https://arxiv.org/abs/2608.15188).
 
 ## Summary
 
